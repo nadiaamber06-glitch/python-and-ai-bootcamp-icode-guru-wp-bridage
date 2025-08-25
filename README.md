@@ -1,1 +1,1 @@
-# python-and-ai-bootcamp-icode-guru-wp-bridage
+# python-and-ai-bootca-icode-guru-wp-bridage
